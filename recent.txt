@@ -1,0 +1,10 @@
+test_finance.db
+financial_report.csv
+finance.db
+app\main.py
+app\auth.py
+app\database.py
+check_imports.py
+requirements.txt
+tests\test_main.py
+app\services\export.py

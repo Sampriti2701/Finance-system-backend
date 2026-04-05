@@ -1,0 +1,19 @@
+============================= test session starts =============================
+platform win32 -- Python 3.9.5, pytest-8.0.0, pluggy-1.6.0
+rootdir: C:\Users\Sampriti Ghosh\.gemini\antigravity\scratch\finance-backend-system
+plugins: anyio-3.7.1, langsmith-0.4.37
+collected 6 items
+
+tests\test_main.py ......                                                [100%]
+
+============================== warnings summary ===============================
+app\database.py:13
+  C:\Users\Sampriti Ghosh\.gemini\antigravity\scratch\finance-backend-system\app\database.py:13: MovedIn20Warning: The ``declarative_base()`` function is now available as sqlalchemy.orm.declarative_base(). (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+    Base = declarative_base()
+
+..\..\..\..\AppData\Roaming\Python\Python39\site-packages\httpx\_client.py:680
+  C:\Users\Sampriti Ghosh\AppData\Roaming\Python\Python39\site-packages\httpx\_client.py:680: DeprecationWarning: The 'app' shortcut is now deprecated. Use the explicit style 'transport=WSGITransport(app=...)' instead.
+    warnings.warn(message, DeprecationWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 6 passed, 2 warnings in 6.60s ========================
